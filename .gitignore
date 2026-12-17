@@ -1,0 +1,4 @@
+.venv/
+.linkedin_token.json
+drafts/
+__pycache__/

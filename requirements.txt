@@ -1,0 +1,5 @@
+requests
+flask
+ddgs
+# optional: only if PROVIDER=anthropic
+anthropic
