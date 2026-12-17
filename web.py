@@ -19,7 +19,7 @@ button{width:auto;padding:8px 16px;cursor:pointer}textarea{min-height:320px}
 <h2>LinkedIn Draft Agent</h2>
 <label>Topic</label><input id=topic placeholder="e.g. Flaky tests in Playwright">
 <div class=row><div><label>Tone</label><input id=tone value="practical and conversational"></div>
-<div><label>Audience</label><input id=aud value="QA engineers and test automation folks"></div></div>
+<div><label>Audience</label><input id=aud value="professionals on LinkedIn interested in this topic"></div></div>
 <label>Your angle / experience (optional)</label><input id=notes>
 <button id=go onclick=draft()>Research &amp; draft</button> <span id=status></span>
 <div id=out hidden>
@@ -73,7 +73,7 @@ def draft():
         return jsonify(error="topic required"), 400
     try:
         d = draft_post(topic, (b.get("tone") or "practical")[:100],
-                       (b.get("audience") or "QA engineers")[:100], (b.get("notes") or "")[:1000])
+                       (b.get("audience") or "a general LinkedIn audience")[:100], (b.get("notes") or "")[:1000])
     except Exception as e:
         return jsonify(error=str(e)), 500
     DRAFTS.mkdir(exist_ok=True)

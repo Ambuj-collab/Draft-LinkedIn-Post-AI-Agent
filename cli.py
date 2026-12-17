@@ -34,7 +34,7 @@ def main():
     d = sub.add_parser("draft")
     d.add_argument("topic")
     d.add_argument("--tone", default="practical and conversational")
-    d.add_argument("--audience", default="QA engineers and test automation folks")
+    d.add_argument("--audience", default="professionals on LinkedIn interested in this topic")
     d.add_argument("--notes", default="", help="your own angle/experience to weave in")
     d.set_defaults(fn=cmd_draft)
     sub.add_parser("auth").set_defaults(fn=lambda a: __import__("linkedin").authenticate())

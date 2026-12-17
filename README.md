@@ -84,6 +84,9 @@ Drafts are saved in `drafts/` as Markdown. Options: `--tone`, `--audience`, `--n
 | `PROVIDER` | `ollama` | `ollama` (free, local) or `anthropic` |
 | `OLLAMA_MODEL` | `qwen2.5:14b` | Any model you have pulled, e.g. `llama3.1:8b`, `gemma3:12b` |
 | `OLLAMA_URL` | `http://localhost:11434` | Ollama server address |
+| `AUTHOR_BIO` | `a senior software test engineer (SDET)` | Who the post is written as. Change it for non-testing topics, e.g. `a product manager` |
+| `SEARCH_RESULTS` | `8` | Web results searched |
+| `READ_PAGES` | `3` | Top results whose full page text is read (the rest use snippets) |
 | `ANTHROPIC_API_KEY` | none | Only for `PROVIDER=anthropic` |
 | `ANTHROPIC_MODEL` | `claude-sonnet-5-5` | Only for `PROVIDER=anthropic` |
 
